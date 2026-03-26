@@ -1,0 +1,24 @@
+.flex{
+    display: flex;
+    align-items: center;
+}
+nav{
+
+ margin: 11px;
+ padding: 10px;
+
+}
+
+
+ul ,li{
+    list-style: none;
+    text-transform: uppercase;
+    padding: 0px 12px;
+    font-weight: light bold;
+    font-size: medium;
+}
+
+.search-bar input {
+  padding: 5px 10px;
+  width: 300px;
+}
