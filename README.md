@@ -1,2 +1,2 @@
 # Myntra-Clone
-Myntra clone homepage.
+Myntra clone homepage using HTMLand CSS.
